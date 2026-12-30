@@ -335,6 +335,11 @@ A curated registry of tools purpose-built for agentic systems — verified by en
 - GitHub: [weave](https://github.com/wandb/weave)
 - Dual-use
 
+**[NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi)** — Compare observations across two agent missions to find the workflow step where reported token usage changed.
+
+- Local fixed-input replay; live measurement requires credentials.
+- Purpose-built for measuring agent workflows.
+
 ---
 
 ## Integrations and Auth
